@@ -1,0 +1,39 @@
+﻿<Window x:Class="mvvm_api_client.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:mvvm_api_client"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <StackPanel Margin="10">
+
+        <!-- Category Selection -->
+        <ComboBox ItemsSource="{Binding Categories}"
+                  SelectedItem="{Binding SelectedCategory}"
+                  Margin="0,0,0,10"/>
+
+        <!-- Load Button -->
+        <Button Content="Get Joke"
+                Command="{Binding LoadJokeCommand}"
+                Margin="0,0,0,10"/>
+
+        <!-- Single Joke -->
+        <TextBlock Text="{Binding CurrentJoke.JokeText}"
+                   TextWrapping="Wrap"
+                   Visibility="{Binding CurrentJoke.Type, Converter={StaticResource SingleVisibilityConverter}}"
+                   FontSize="14"/>
+
+        <!-- Two-Part Joke -->
+        <StackPanel Visibility="{Binding CurrentJoke.Type, Converter={StaticResource TwoPartVisibilityConverter}}">
+            <TextBlock Text="{Binding CurrentJoke.Setup}"
+                       FontWeight="Bold"
+                       TextWrapping="Wrap"
+                       Margin="0,0,0,5"/>
+            <TextBlock Text="{Binding CurrentJoke.Delivery}"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+
+    </StackPanel>
+</Window>

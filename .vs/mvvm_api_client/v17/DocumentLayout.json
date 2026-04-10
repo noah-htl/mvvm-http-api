@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\mvvm_api_client\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\services\\jokeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:services\\jokeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\visibilityconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:visibilityconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:models\\joke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|h:\\mvvm_api_client\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2AD2ED9-6422-4EB7-9172-9AEBDAE39C1E}|mvvm_api_client.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VisibilityConverters.cs",
+              "DocumentMoniker": "H:\\mvvm_api_client\\VisibilityConverters.cs",
+              "RelativeDocumentMoniker": "VisibilityConverters.cs",
+              "ToolTip": "H:\\mvvm_api_client\\VisibilityConverters.cs",
+              "RelativeToolTip": "VisibilityConverters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:45:26.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Joke.cs",
+              "DocumentMoniker": "H:\\mvvm_api_client\\Models\\Joke.cs",
+              "RelativeDocumentMoniker": "Models\\Joke.cs",
+              "ToolTip": "H:\\mvvm_api_client\\Models\\Joke.cs",
+              "RelativeToolTip": "Models\\Joke.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwB4AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T06:19:44.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "H:\\mvvm_api_client\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml.cs",
+              "ToolTip": "H:\\mvvm_api_client\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:46:04.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JokeService.cs",
+              "DocumentMoniker": "H:\\mvvm_api_client\\Services\\JokeService.cs",
+              "RelativeDocumentMoniker": "Services\\JokeService.cs",
+              "ToolTip": "H:\\mvvm_api_client\\Services\\JokeService.cs",
+              "RelativeToolTip": "Services\\JokeService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAlwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T12:28:45.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "H:\\mvvm_api_client\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.xaml",
+              "ToolTip": "H:\\mvvm_api_client\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T09:46:48.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "H:\\mvvm_api_client\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "H:\\mvvm_api_client\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-17T09:46:24.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "H:\\mvvm_api_client\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "H:\\mvvm_api_client\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T09:46:23.07Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
